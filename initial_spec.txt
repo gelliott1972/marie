@@ -1,0 +1,12 @@
+We are making a life coach app
+The goal is to hold Marie (me) accountable to my 2026 goals
+I want to be reminded every day when I am at my most available what I can do as the next action to help me achieve my goals
+I want it to be on my mobile
+I want it to be quite re-active - know where I am, what I am doing and when I am most likely to take action
+I don't have a lot of experience making apps
+This is a new project for me so I need some hand holding on the technical details.
+My background is 20 years as a product manager in the IT space but with no real hands on technical execution capability
+At this stage I want to discuss a plan around how this would work and create an actionable TODO list
+I'd prefer to implement in steps and iterate - no big jumps.
+Ask plenty of questions and then let's arrive at an agreed spec.
+
